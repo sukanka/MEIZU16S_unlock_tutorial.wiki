@@ -39,3 +39,10 @@ fastboot flash recovery $YourPath/YourRecovery.img
 ​		其中 `$YourPath/YourRecovery.img` 表示你下载的 TWRP 文件， 可以直接用鼠标拖进去，不用自己输。
 
 ​		然后**手动**进入 `Recovery` 模式, 千万别输代码进入,不然会直接进系统.
+## 写在最后
+
+欢迎各位解锁的小伙伴分享你为了上 `Flyme 8` 所做的尝试或是其他在解锁过程中发现的有用的经验, 请提 Issue, 我会总结出来放到结论里面. 也欢迎各位小伙伴分享你自己的解锁文件.
+
+下面是云要饭环节：如果您喜欢我所作的工作, 可以考虑捐赠我, 点击[这里](https://qr.alipay.com/tsx01402sza3o66naw0o9c6)通过支付宝捐赠我，您的任何捐赠都会使我的情况变得更好.
+
+酷安用户[@法师苏沐橙](http://www.coolapk.com/u/2848078 ) 是一位ROMER, 在未来的一段时间,他将会为 16S 和16S Pro 移植和适配一些ROM, 有兴趣的酷友可以关注他。也希望大家多多捐赠他，这是他的[支付宝链接](https://qr.alipay.com/fkx07420hzy1o5wic1ero8b ),大家的支持是他继续做包的动力。
