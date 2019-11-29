@@ -1,6 +1,6 @@
 # 魅族解锁教程
 
-建议阅读顺序 [技巧](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E9%AD%85%E6%97%8F%E5%B8%B8%E7%94%A8%E6%8A%80%E5%B7%A7)、[线刷](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B)、[解锁]()、[刷入TWRP](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP)
+建议阅读顺序 [技巧](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E9%AD%85%E6%97%8F%E5%B8%B8%E7%94%A8%E6%8A%80%E5%B7%A7)、[线刷](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B)、[解锁](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL)、[刷入TWRP](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP)
 ## 网络文件
 
 建议在解锁前准备好相应机型的救砖包,以免变砖救不回.
