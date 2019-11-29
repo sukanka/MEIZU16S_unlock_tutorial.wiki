@@ -3,7 +3,7 @@
 - [新方法(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81#%E6%96%B0%E6%96%B9%E6%B3%95fastboot)
 - [老方法(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81#%E8%80%81%E6%96%B9%E6%B3%959008)
 
-建议解锁按照降级教程刷一遍或者在 Recovery 按5次音量上,5次音量下,彻底清除一次数据. 
+建议解锁之后按照降级教程刷一遍或者在 Recovery 按5次音量上,5次音量下,彻底清除一次数据. 
 
 ***
 
