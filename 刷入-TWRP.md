@@ -1,6 +1,6 @@
 本篇主要分为两部分
 * [安装Adb/Fastboot 驱动](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP#%E5%AE%89%E8%A3%85-adbfastboot-%E9%A9%B1%E5%8A%A8)
-* [刷入 TWRP](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP#%E5%AE%89%E8%A3%85-adbfastboot-%E9%A9%B1%E5%8A%A8)
+* [刷入 TWRP](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP#%E5%88%B7%E5%85%A5-twrp)
 # 安装 Adb/Fastboot 驱动
 使用 `platform-tools.zip` 中的文件更新你的 `adb` 到最新版, 最新版的 `platform-tools` 可以在 [Android Developers](https://developer.android.com/studio/releases/platform-tools) 下载到.
 你可以打开 Powershell 输入 `adb version` 查看当前的 `adb` 版本, 
