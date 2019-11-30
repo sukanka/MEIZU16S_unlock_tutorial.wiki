@@ -7,5 +7,5 @@
 ### [English Tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Guide-to-Unlock-Your-MEIZU-Device)
 * [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills)
 * [Unlock BL](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
-* [Flash TWRP]()
+* [Flash TWRP](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Flash-TWRP)
 * [Downgrade Tutorial]()
