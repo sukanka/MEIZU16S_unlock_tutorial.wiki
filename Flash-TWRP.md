@@ -27,6 +27,19 @@ Then you can flash TWRP.
 
 # Flash TWRP
 You can obtain the latest TWRP at [@wzsx150](https://weibo.com/u/6033736159) , you are suggested to follow him on sina blog.
+Here I paste the links to the files, these TWRP files supports both Chinese and English. If you like these TWRP, please buy the original author a cup of coffee, you can donate @wzsx150 via [Alipay](HTTPS://QR.ALIPAY.COM/FKX068680PCNDJQFOP9RD2), or you can donate me via [PayPal](https://www.paypal.me/sukanka98) and leave a message "To wzsx150", I will transfer to him later.
+
+| Device        | TWRP version | build date | link                                                         | password |
+| ------------- | ------------ | ---------- | ------------------------------------------------------------ | -------- |
+| MEIZU M6      | 3.2.3        | 2018.10.07 | [BaiduNetdisk](https://pan.baidu.com/s/1mjbjKSg)             | ki4c     |
+| MEIZU 16      | 3.3.1        | 2019.09.18 | [BaiduNetdisk](https://pan.baidu.com/s/1RhRnez2av9CKlsErKuTocA) | b8bq     |
+| MEIZU 16plus  | 3.3.1        | 2019.09.18 | [BaiduNetdisk](https://pan.baidu.com/s/1KwqQnMfwY2DoFqFoPP0zCw) | yve2     |
+| MEIZU 16x     | 3.3.1        | 2019.09.21 | [BaiduNetdisk](https://pan.baidu.com/s/1rSIRonfgDsymHSOBx9PhRw) | bksr     |
+| MEIZU 16s     | 3.3.1        | 2019.09.27 | [BaiduNetdisk](https://pan.baidu.com/s/12t_I1bNOSG3FrqKvCPsnCA) | cpjv     |
+| MEIZU 16s pro | 3.3.1        | 2019.09.27 | [BaiduNetdisk](https://pan.baidu.com/s/13S4n7-itP4VQvfgpeRmNSQ) | yhbu     |
+| MEIZU note9   | 3.3.1        | 2019.09.27 | [BaiduNetdisk](https://pan.baidu.com/s/1j6KdGT5-M3JTwZK2iuyc1A) | kwmw     |
+| MEIZU X8      | 3.3.1        | 2019.09.21 | [BaiduNetdisk](https://pan.baidu.com/s/1eRms9pLc75ABQpgpB44C1Q) | 8tad     |
+
 
 Reboot you device into  `FASTBOOT` mode， connect it to your computer, open Powershell and input
 ```
