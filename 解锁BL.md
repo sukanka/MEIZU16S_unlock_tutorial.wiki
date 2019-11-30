@@ -1,5 +1,5 @@
 
-目前解锁有两种方法,一种是基于9008模式的老方法,解锁原因为 `Factory()`, 另一种是基于Fastboot 解锁的新方法,解锁原因为 `Fastboot`. 建议使用新方法,下面提供直达链接
+目前解锁有两种方法,一种是基于9008模式的老方法,解锁原因为 `Factory()`, 另一种是基于Fastboot 解锁的新方法,解锁原因为 `Fastboot`. 建议使用新方法, 16S使用新方法可以升级到 Flyme 8, 其他机型也可以. 下面提供直达链接
 - [新方法(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81#%E6%96%B0%E6%96%B9%E6%B3%95fastboot)
 - [老方法(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL#%E8%80%81%E6%96%B9%E6%B3%959008)
 
