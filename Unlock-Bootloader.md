@@ -4,7 +4,7 @@ There are TWO methods to unlock your phone, **I suggest the new one**, which is 
 
 Here are the links to the two methods:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
-* [Old Method(9008)]()
+* [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
 
 # New Method(Fastboot)
 This method shall work for all MEIZU devices with Qualcomm processor. This method unlocks your phone in Fastboot mode. Below are the steps:
