@@ -6,4 +6,4 @@ You are suggested to read **[Skills](https://github.com/sukanka/MEIZU16S_unlock_
  TODO
 
 # Write At Last
-TODO
+If you like my work, please donate me via [Alipay](https://qr.alipay.com/tsx01402sza3o66naw0o9c6) or [PayPal](https://www.paypal.me/sukanka98). Any donation will make me better!
