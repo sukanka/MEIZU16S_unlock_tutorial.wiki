@@ -26,8 +26,9 @@ If error occurs, which means you did not add the path to your SYSTEM PATH correc
 Then you can flash TWRP.
 
 # Flash TWRP
-You can obtain the latest TWRP at [@wzsx150](https://weibo.com/u/6033736159) , you are suggested to follow him on sina blog.
-Here I paste the links to the files, these TWRP files supports both Chinese and English. If you like these TWRP, please buy the original author a cup of coffee, you can donate @wzsx150 via [Alipay](HTTPS://QR.ALIPAY.COM/FKX068680PCNDJQFOP9RD2), or you can donate me via [PayPal](https://www.paypal.me/sukanka98) and leave a message "To wzsx150", I will transfer to him later.
+You can obtain the latest TWRP at [@wzsx150](https://weibo.com/u/6033736159), and you are suggested to follow him on sina blog.
+
+Here I paste the links to the files. These TWRP files supports both Chinese and English. If you like these TWRP, please buy the original author a cup of coffee, you can donate @wzsx150 via [Alipay](HTTPS://QR.ALIPAY.COM/FKX068680PCNDJQFOP9RD2), or you can donate me via [PayPal](https://www.paypal.me/sukanka98) and leave a message "To wzsx150", I will transfer to him later.
 
 | Device        | TWRP version | build date | link                                                         | password |
 | ------------- | ------------ | ---------- | ------------------------------------------------------------ | -------- |
@@ -40,6 +41,7 @@ Here I paste the links to the files, these TWRP files supports both Chinese and 
 | MEIZU note9   | 3.3.1        | 2019.09.27 | [BaiduNetdisk](https://pan.baidu.com/s/1j6KdGT5-M3JTwZK2iuyc1A) | kwmw     |
 | MEIZU X8      | 3.3.1        | 2019.09.21 | [BaiduNetdisk](https://pan.baidu.com/s/1eRms9pLc75ABQpgpB44C1Q) | 8tad     |
 
+After you get the right TWRP file. You can start to flash TWRP.
 
 Reboot you device into  `FASTBOOT` mode， connect it to your computer, open Powershell and input
 ```
