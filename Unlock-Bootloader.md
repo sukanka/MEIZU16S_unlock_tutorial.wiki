@@ -1,6 +1,9 @@
-There are TWO methods to unlock your phone, I suggest the new one, which is based on Fastboot mode.
+There are TWO methods to unlock your phone, **I suggest the new one**, which is based on Fastboot mode.
+
+**Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.**
+
 Here are the links to the two methods:
-* [New Method(Fastboot)]()
+* [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
 * [Old Method(9008)]()
 
 # New Method(Fastboot)
@@ -35,3 +38,28 @@ This method shall work for all MEIZU devices with Qualcomm processor. This metho
 A picture with Magisk and the model name.
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128202330.jpg)
+
+# Old Method(9008)
+
+Here are the steps: 
+
+* Install [QualcommHS-USB9008 driver](https://github.com/RicardoMullion/Qualcomm_USB_Driver/blob/10037.3/QUD.WIN.1.1_Installer_10037.3_Setup.exe)
+
+* Download the [master branch](https://github.com/sukanka/MEIZU16S_unlock_tutorial/archive/master.zip) and upzip it and go to the unzipped `MZLOCK` directory.
+* Reboot your phone into 9008 mode. Usually that is "Poweroff your phone, and hold **all Volume keys** and connect your phone to computer." or you can see another way in the [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills) page. 
+
+* Remember the 9008 port number.
+
+* Click on `generate port_trace.bat`, follow the instructions.
+* Donate US$5 or 40CNY or more using the one of following links:
+> * AliPay(40CNY or more): https://qr.alipay.com/fkx00192pp27kkelhxljf0b
+> * Bitcoin: bc1q05trax2je6jwf4l99u2z8e0twr3kvq5yssn7g7
+> * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
+> * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
+> * PayPal: http://paypal.me/remotka
+
+* Email the generated `port_trace.txt` file to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot, and wait for  reply, you will get your `BL.bin` and `flash.bin`. 
+
+* Copy the `BL.bin` and `flash.bin` into `MZLOCK`, and then click on `unlock.bat` and follow the instructions.
+
+* go to stock recovery and click **Volume up** for 5 times, then **Volume down** for 5 times to erase your data fully, or the touch screen won't work after unlock.
