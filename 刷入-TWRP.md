@@ -25,11 +25,10 @@
 然后就可以刷入 TWRP 了。使用 [@wzsx150](https://weibo.com/u/6033736159) 制作的最新的MEIZU 16S 的 [TWRP](https://pan.baidu.com/s/1As7Qo92pheuwEZTARUMCeQ),  提取码: 2333 ,想要获取最新的 TWRP 可以关注作者的微博.
 
 手机重启进入 `FASTBOOT` 模式， 连上电脑，然后输入
-
 ```
 fastboot flash recovery $YourPath/YourRecovery.img
 ```
-
 ​其中 `$YourPath/YourRecovery.img` 表示你下载的 TWRP 文件， 可以直接用鼠标拖进去，不用自己输入。
-
 ​然后**手动**进入 `Recovery` 模式, 千万别输代码进入,不然会直接进系统.
+
+进入TWRP 之后可以刷你需要的包和模块, 推荐刷入最新的[Magisk](https://github.com/topjohnwu/Magisk/releases/latest) 来防止恢复官方Recovery 和获取Root 权限.
