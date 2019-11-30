@@ -13,16 +13,17 @@ If error occurs, which means you did not add the path to your SYSTEM PATH correc
 * unzip the `platform-tools.zip` to somewhere you like, say `C:\Android`
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222408.png)
 * Search **PATH** in Cortana, and press Enter.
-  ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222524.png)
-* 选择环境变量
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222551.png)
-* 选择**系统变量**的 `Path` 选择编辑
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222612.png)
-* 选择**新建**, 输入你的存放 adb 文件的文件夹, 比如我的 `C:\Android` ,一路点击确定,直到退出.
-![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222638.png)
-* 再次尝试 ` adb version` 命令. 
-* 驱动装好了以后只要你不删除它，也不需要重装，可以开始后面的步骤。
-# 刷入 TWRP
+  ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191130151139.png)
+* Click on `Environment Variables`
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191130151255.png)
+* Double Click on **PATH** in the **System Variables**
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191130151405.png)
+* Click on **Browse** and then choose the directory that contains your adb and fastboot files
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191130151757.png)
+* Reboot your computer to activate the new System Variable.
+* Retry ` adb version`  in Powershell.
+
+# Flash TWRP
 然后就可以刷入 TWRP 了。使用 [@wzsx150](https://weibo.com/u/6033736159) 制作的最新的MEIZU 16S 的 [TWRP](https://pan.baidu.com/s/1As7Qo92pheuwEZTARUMCeQ),  提取码: 2333 ,想要获取最新的 TWRP 可以关注作者的微博.
 
 手机重启进入 `FASTBOOT` 模式， 连上电脑，配置好 platform-tools 驱动, platform-tools 可以从[谷歌开发者](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)下载.然后输入
