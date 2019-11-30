@@ -19,7 +19,7 @@
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222612.png)
 * 选择**新建**, 输入你的存放 adb 文件的文件夹, 比如我的 `C:\Android` ,一路点击确定,直到退出.
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129222638.png)
-* 再次尝试 ` adb version` 命令. 
+* 重启电脑,使新的环境变量生效,再次尝试 ` adb version` 命令. 
 * 驱动装好了以后只要你不删除它，也不需要重装，可以开始后面的步骤。
 # 刷入 TWRP
 然后就可以刷入 TWRP 了。使用 [@wzsx150](https://weibo.com/u/6033736159) 制作的最新的MEIZU 16S 的 [TWRP](https://pan.baidu.com/s/1As7Qo92pheuwEZTARUMCeQ),  提取码: 2333 ,想要获取最新的 TWRP 可以关注作者的微博.
