@@ -95,6 +95,8 @@ Connect your phone to computer, input \*#\*#88#\*#\* in your phone's dialer, the
 
 7. You are suggested to email you QCN backup to yourself for best restoration.
 
+8. If your baseband and IMEI get lost, you can search the [qcn-backup](https://github.com/sukanka/MEIZU16S_unlock_tutorial/tree/qcn-backup) branch to find a suitable qcn backup for you. Then you can use this tutorial to restore the qcn and use [Qualcomm Smartphone Write IMEI Tool](https://androidmtk.com/download-qualcomm-smartphone-write-imei-tool) to modify the IMEI.
+9. If you'd like to share your qcn backup, you can come up with an issue and provide your share link. The qcn file must be named in the following way: **Model_threeDigits.qcn**, (e.g. 16S_010.qcn)
 ## Other tools
 
 * [QGDP](https://qgdptool.com/category/download ) 
