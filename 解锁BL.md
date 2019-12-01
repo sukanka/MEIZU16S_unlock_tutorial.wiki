@@ -42,10 +42,10 @@
 # 老方法(9008)
 
 本方法基于 @WHALE52 转载的[解锁教程](https://www.coolapk.com/feed/14942258?shareKey=ZGNhNThhZTM5Mzk2NWRkMzYyMDA~&shareUid=453578&shareFrom=com.coolapk.market_9.6.3)修改而来。
-下面是具体步骤，如果你已有文件，可以跳过某些步骤。
+下面是具体步骤，如果你已有文件，可以跳过某些步骤。本方法现在不能免费获取解锁文件.
 ***
 1. 下载[master分支](https://github.com/sukanka/MEIZU16S_unlock_tutorial/archive/master.zip) 并解压到一个你喜欢的地方。
 2. 下载你的机型的线刷包，解压，将`prog_firehose_ddr.elf` 放入解锁工具所在的文件夹 `MZLOCK`，手机进入 9008 模式，连上电脑，
-3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**. 也可以不捐赠,等10-30天.
+3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
 4. 收到回复的解锁文件 `bl.bin`和 `flash.bin` 后，将它们放在解锁工具的文件夹`MZLOCK`下面。
 5. 双击 `unlock.bat`， 根据提示解锁。
