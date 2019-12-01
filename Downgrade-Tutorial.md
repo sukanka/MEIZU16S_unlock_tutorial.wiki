@@ -81,6 +81,7 @@ There are two ways in preparing stage. Here is the first, you need root to perfo
    ```
 Or an alternative way: 
 Connect your phone to computer, input \*#\*#88#\*#\* in your phone's dialer, then choose **QPST** and allow **USB debugging**
+
 6. In **QFIL** it shows **Qualcomm HS-USB Android DIAG 901D (COM X)** where X is an Integer, the line varies  when you use different ways. 
  ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191130165519.png)
 
