@@ -23,7 +23,7 @@ This method shall work for all MEIZU devices with Qualcomm processor. This metho
 > * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
 > * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
 > * PayPal: http://paypal.me/remotka
-4. Email your `req.dat` it to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot. You will get the reply with a file like `xxx_res.dat`(referred as `res.dat` below) in about 3 hours. Sometimes the reply will be in Trash, please check it. Or you can get the file in the free queue, waiting for about 10-30 days.
+4. Email your `req.dat` it to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot. You will get the reply with a file like `xxx_res.dat`(referred as `res.dat` below) in about 3 hours. Sometimes the reply will be in Trash, please check it. Or you can get the file in the free queue, waiting for about 10-40 days.
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
 
@@ -58,7 +58,7 @@ Here are the steps:
 > * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
 > * PayPal: http://paypal.me/remotka
 
-* Email the generated `port_trace.txt` file to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot, and wait for  reply, you will get your `BL.bin` and `flash.bin`. 
+* Email the generated `port_trace.txt` file to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot, and wait for  reply, you will get your `BL.bin` and `flash.bin` in about 3 hours.
 
 * Copy the `BL.bin` and `flash.bin` into `MZLOCK`, and then click on `unlock.bat` and follow the instructions.
 
