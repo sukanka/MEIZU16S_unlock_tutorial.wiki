@@ -2,10 +2,10 @@ There are TWO methods to unlock your phone, **I suggest the new one**, which is 
 
 **Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.**
 
-Here are the links to the two methods:
+Here are the links to the two methods and the relock method:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
 * [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
-* [Relock Method]()
+* [Relock Method](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#relock-method)
 
 # New Method(Fastboot)
 This method shall work for all MEIZU devices with Qualcomm processor. This method unlocks your phone in Fastboot mode. Below are the steps:
