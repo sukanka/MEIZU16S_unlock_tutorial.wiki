@@ -5,6 +5,7 @@ There are TWO methods to unlock your phone, **I suggest the new one**, which is 
 Here are the links to the two methods:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
 * [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
+* [Relock Method]()
 
 # New Method(Fastboot)
 This method shall work for all MEIZU devices with Qualcomm processor. This method unlocks your phone in Fastboot mode. Below are the steps:
@@ -63,3 +64,11 @@ Here are the steps:
 * Copy the `BL.bin` and `flash.bin` into `MZLOCK`, and then click on `unlock.bat` and follow the instructions.
 
 * go to stock recovery and click **Volume up** for 5 times, then **Volume down** for 5 times to erase your data fully, or the touch screen won't work after unlock.
+
+# Relock Method
+
+Reboot your device to fastboot mode, connect it to your computer, then input 
+```
+fastboot oem lock
+```
+in Powershell or CMD. **DO WIPE YOUR PHONE TOTALLY IN  STOCK RECOVERY AFTER THIS!!**
