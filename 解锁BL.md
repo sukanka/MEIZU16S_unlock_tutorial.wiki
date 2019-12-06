@@ -2,7 +2,7 @@
 目前解锁有两种方法,一种是基于9008模式的老方法,解锁原因为 `Factory()`, 另一种是基于Fastboot 解锁的新方法,解锁原因为 `Fastboot`. 建议使用新方法, 16S使用新方法可以升级到 Flyme 8, 其他机型也可以. 下面提供直达链接
 - [新方法(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81#%E6%96%B0%E6%96%B9%E6%B3%95fastboot)
 - [老方法(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL#%E8%80%81%E6%96%B9%E6%B3%959008)
-
+- [回锁方法]()
 **建议解锁之后按照降级教程刷一遍，或者重启进入 Recovery(可能要等比较久), 在 Recovery 按5次音量上,5次音量下,彻底清除一次数据.** 不然可能会出现各种各样的问题,比如不能开机、在Recovey 不能触屏。
 
 ***
@@ -21,7 +21,7 @@
 
 3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `892xxxxxx_req.dat` 的文件,
 
-   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天.
+   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
 
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
@@ -50,3 +50,10 @@
 3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
 4. 收到回复的解锁文件 `bl.bin`和 `flash.bin` 后，将它们放在解锁工具的文件夹`MZLOCK`下面。
 5. 双击 `unlock.bat`， 根据提示解锁。
+
+# 回锁方法
+将手机重启到 Fastboot 模式,连上电脑, 电脑打开命令行输入 
+```
+fastboot oem lock
+```
+即可回锁, **回锁之后建议在 Recovery 彻底清除一次数据!**
