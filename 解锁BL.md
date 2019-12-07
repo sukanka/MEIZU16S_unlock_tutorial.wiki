@@ -4,7 +4,7 @@
 - [老方法(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL#%E8%80%81%E6%96%B9%E6%B3%959008)
 - [回锁方法](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL#%E5%9B%9E%E9%94%81%E6%96%B9%E6%B3%95)
 
-**建议解锁之后按照降级教程刷一遍，或者重启进入 Recovery(可能要等比较久), 在 Recovery 按5次音量上,5次音量下,彻底清除一次数据.** 不然可能会出现各种各样的问题,比如不能开机、在Recovey 不能触屏。
+**建议解锁之后使用 `fastboot -w` 来清除数据，或者重启进入官方Recovery(可能要等比较久), 在 Recovery 按5次音量上,5次音量下,彻底清除一次数据.** 不然可能会出现各种各样的问题,比如不能开机、在Recovey 不能触屏。
 
 ***
 
