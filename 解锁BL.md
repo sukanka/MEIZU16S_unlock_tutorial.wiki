@@ -30,7 +30,7 @@
 4. 收到回信之后,会有一个`xxx_res.dat` 文件,将它放到哪个软件的根目录,打开软件,选择 `Unlock BL` 选择你收到的 `xxx_res.dat` 文件.
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203206.jpg)
-确定之后等一会儿,如果显示了绿色的**Congrats! BL Unlocked** 就表示成功解锁了.
+完成之后进入 Fastboot 模式,如果显示 unlocked 就表示成功解锁了. 如果显示 locked 表示未解锁.
 
 5. 最后放两张图
 
