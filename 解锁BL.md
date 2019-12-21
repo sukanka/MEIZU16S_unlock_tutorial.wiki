@@ -16,11 +16,11 @@
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128202958.jpg)
 
-2. 重启手机进入`Fastboot`,连接电脑,确保检测到了设备
+2. 重启手机进入`Fastboot`,连接电脑,确保检测到了设备, 如果没有检测到设备,请自行安装驱动,包括但不限于XX精灵(此处应有广告费).
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203055.jpg)
 
-3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `892xxxxxx_req.dat` 的文件,
+3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `xxxxxxxxx_req.dat` 的文件,
 
    将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
 
