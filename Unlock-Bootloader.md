@@ -18,7 +18,7 @@ This method shall work for all MEIZU devices with Qualcomm processor. This metho
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203055.jpg)
 
-3. Clike on `Create request` button, a file named as `892xxxxxx_req.dat` ( referred as `req.dat` below) will be generated in the same folder that the software is in. Donate US$5 or 40CNY or more using the one of following links:
+3. Clike on `Create request` button, a file named as `xxxxxxxxx_req.dat` ( referred as `req.dat` below) will be generated in the same folder that the software is in. Donate US$5 or 40CNY or more using the one of following links:
 > * AliPay(40CNY or more): https://qr.alipay.com/fkx00192pp27kkelhxljf0b
 > * Bitcoin: bc1q05trax2je6jwf4l99u2z8e0twr3kvq5yssn7g7
 > * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
