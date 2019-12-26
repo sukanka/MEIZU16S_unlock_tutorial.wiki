@@ -6,6 +6,8 @@
 ### 9008 方法
 利用 QFIL 导出 frp 分区，用 Hex 编辑器修改地址或者直接使用 xingrz 制作的[网页修改器](https://frp.xingrz.me/)
 再利用 QFIL 恢复改好的 frp 分区。
+*首先根据 [线刷教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B#%E5%88%B7%E6%9C%BA%E6%95%99%E7%A8%8B) 安装好QPST, 同时你需要一个线刷包(其实是需要 Programmer). 根据线刷教程把线刷包配置好(建议除了最后的刷机不做,其他步骤都做), 然后进入 **Tools> partion manager** 就可以开始管理分区了, 然后找到 `frp` 右键,选择第一个, 再选择 `Read`, 在 `C:\Users\$Username\AppData\Roaming\Qualcomm\QFIL\COMPORT_$NUM` 下找到刚刚备份好的 frp 分区,名字不叫 `frp.bin`,不过无所谓.
+注意 `$Username`改成你的用户名, `$NUM` 改成你的 9008 端口号码.
 
 ### 基于命令行的方法
 **此方法需要root 权限**
