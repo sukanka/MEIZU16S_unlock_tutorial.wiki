@@ -33,6 +33,7 @@
 ### 基于命令行的方法
 **此方法需要root 权限**
 使用终端（手机上的终端模拟器或者电脑上的命令行，如果使用电脑，请先安装好 adb 工具，将手机脸上电脑，打开命令行，然后输入 `adb shell`)
+* 输入 `su` 在手机上授予 shell root 权限。
 * 输入 `dd if=/dev/block/bootdevice/by-name/frp of=/sdcard/frp.bin` 将 frp 分区导出到手机存储空间根目录，文件名为 `frp.bin`.
 * 使用网页修改器修改 `frp.bin`
 * 将改好的 `frp.bin` 放回 手机存储空间根目录。
