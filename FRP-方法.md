@@ -14,7 +14,7 @@
 ### 9008 方法
 利用 QFIL 导出 frp 分区，用 Hex 编辑器修改地址或者直接使用 xingrz 制作的[网页修改器](https://frp.xingrz.me/)
 再利用 QFIL 恢复改好的 frp 分区。
-* 首先根据 [线刷教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B#%E5%88%B7%E6%9C%BA%E6%95%99%E7%A8%8B) 安装好QPST, 同时你需要一个线刷包(其实是需要 Programmer). 根据线刷教程把线刷包配置好(建议除了最后的刷机不做,其他步骤都做).
+* 首先根据 [线刷教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B#%E5%88%B7%E6%9C%BA%E6%95%99%E7%A8%8B) 安装好QPST, 同时你需要一个线刷包(其实是需要 Programmer, 可以在[中文教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B)找到). 根据线刷教程把线刷包配置好(建议除了最后的刷机不做,其他步骤都做).
 1. 进入**Tools> partion manager**就可以开始管理分区了
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191226141905.png)
