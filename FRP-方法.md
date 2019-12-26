@@ -4,7 +4,10 @@
 
 如果你设置里有 OEM 解锁, 直接打开就好. 然后直接使用解锁命令解锁即可.
 ## 主要思路
-针对隐藏OEM 解锁的部分机型, 导出 frp 分区， 修改`07fff0` 地址的值为1， 然后刷回修改的 frp 分区。再用 fastboot 命令解锁.
+针对隐藏OEM 解锁的部分机型, 导出 frp 分区， 修改`07fff00f` 地址的值为1 (07fff0 最后一列)
+![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191226154351.png)
+
+然后刷回修改的 frp 分区。再用 fastboot 命令解锁.
 ## 详细操作
 导出和刷回frp 现有基于命令行的和基于9008的方法。
 
