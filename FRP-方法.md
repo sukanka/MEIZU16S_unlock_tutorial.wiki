@@ -1,3 +1,4 @@
+如果你设置里有 OEM 解锁, 直接打开就好. 然后直接使用解锁命令解锁即可.
 ## 主要思路
 导出 frp 分区， 修改`07fff0` 地址的值为1， 然后刷回修改的 frp 分区。
 ## 详细操作
@@ -20,5 +21,7 @@
 ### 解锁
 
 **解锁会清除手机上所有数据**
+关于解锁命令: @[XiNGRZ](https://m.weibo.cn/status/4453749160334248)
+> 骁龙845, 骁龙710 以上使用 `fastboot flashing unlock`, 之前的老机型使用 `fastboot oem unlock`
 
-电脑先装好 fastboot 工具，手机重启进入 fastboot 模式，连上电脑，打开命令行，输入 `fastboot flashing unlock`， 手机上会有提示， 使用音量键选择 ` UNLOCK THE BOOTLOADER`, 电源键确认。 
+电脑先装好 fastboot 工具，手机重启进入 fastboot 模式，连上电脑，打开命令行，输入解锁命令， 手机上会有提示， 使用音量键选择 ` UNLOCK THE BOOTLOADER`, 电源键确认。 
