@@ -1,6 +1,6 @@
-If you are using ODM models such as 16T, Note 9, 16x. You can use this method to unlock your device FOR FREE.
+If you are using ODM models such as 16T, Note 9, 16x. You can use this method to unlock your device FOR FREE. The original idea is from [@HenGe_](https://weibo.com/lbule).
 
-This method do not applies to Non-ODM models, like 16s and 16th and so on.
+This method do not applies to Non-ODM(or OEM) models, like 16s and 16th and so on.
 
 Basically, the idea is that on some devices, the option to allow oem unlock is hidden, we must set it to true before we can unlock our phones. **Thus if you can see allow oem unlock option in developer options, you do not need to modify frp partion.**
 
@@ -22,7 +22,7 @@ There are two methods by which we can dump the frp partion: 9008 based and shell
 6. Go and find your frp partion in `C:\Users\$Username\AppData\Roaming\Qualcomm\QFIL\COMPORT_$NUM`, where `$Username` is your user name and `$NUM` is your port number. Rename it as `frp.bin`
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191226142506.png)
 
-7. change 0007fff0f to 01, or you can use [xingrz's website](https://frp.xingrz.me/) to modify it automatically.
+7. change 0007fff0f to 01, or you can use [XiNGRZ's website](https://frp.xingrz.me/) to modify it automatically.
 upload your `frp.bin` first and then download the modified one.
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191226154351.png)
 
