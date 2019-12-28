@@ -1,6 +1,7 @@
-注意:本方法适用于 **16T, 16xs, Note9, X8, Note6 等公模机(ODM)**,本方法是完全免费的。
+注意:本方法适用于 **16T, 16xs, Note9, X8, Note6 等公模机(ODM)**,本方法是完全免费的, 思路来源于 [@HenGe_](https://weibo.com/lbule)。
 
- 16S, 16S Pro, 16th, 16th Plus 暂时无法使用本方法, 请参见[解锁 BL](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL), **注意: 这可能会导致一定的费用!**
+ 16S, 16S Pro, 16th, 16th Plus 暂时无法使用本方法, 解锁方法请参见[解锁 BL](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL), **注意: 这可能会导致一定的费用!**
+
 
 如果你设置里有 OEM 解锁, 直接打开就好. 然后直接使用解锁命令解锁即可.
 ## 主要思路
@@ -12,7 +13,7 @@
 导出和刷回frp 现有基于命令行的和基于9008的方法。
 
 ### 9008 方法
-利用 QFIL 导出 frp 分区，用 Hex 编辑器修改地址或者直接使用 xingrz 制作的[网页修改器](https://frp.xingrz.me/)
+利用 QFIL 导出 frp 分区，用 Hex 编辑器修改地址或者直接使用 [@XiNGRZ](https://weibo.com/xingrz) 制作的[网页修改器](https://frp.xingrz.me/)
 再利用 QFIL 恢复改好的 frp 分区。
 * 首先根据 [线刷教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E7%BA%BF%E5%88%B7%E6%95%99%E7%A8%8B#%E5%88%B7%E6%9C%BA%E6%95%99%E7%A8%8B) 安装好QPST, 同时你需要一个线刷包(其实是需要 Programmer, 可以在[中文教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B)找到). 根据线刷教程把线刷包配置好(建议除了最后的刷机不做,其他步骤都做).
 1. 进入**Tools> partion manager**就可以开始管理分区了
