@@ -60,4 +60,3 @@ fastboot oem lock
 ```
 即可回锁, **回锁之后建议在 Recovery 彻底清除一次数据!**
 
-# 支付宝捐赠连接
