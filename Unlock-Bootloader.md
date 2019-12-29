@@ -21,7 +21,7 @@ This method shall work for all MEIZU devices with Qualcomm processor. This metho
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203055.jpg)
 
 3. Clike on `Create request` button, a file named as `xxxxxxxxx_req.dat` ( referred as `req.dat` below) will be generated in the same folder that the software is in. Donate US$5 or 40CNY or more using the one of following links:
-> * AliPay(40CNY or more): https://qr.alipay.com/fkx00192pp27kkelhxljf0b
+> * [Alipay remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175): Scan the QR code via Alipay.
 > * Bitcoin: bc1q05trax2je6jwf4l99u2z8e0twr3kvq5yssn7g7
 > * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
 > * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
@@ -55,7 +55,7 @@ Here are the steps:
 
 * Click on `generate port_trace.bat`, follow the instructions.
 * Donate US$5 or 40CNY or more using the one of following links:
-> * AliPay(40CNY or more): https://qr.alipay.com/fkx00192pp27kkelhxljf0b
+> * [Alipay remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175): Scan the QR code via Alipay.
 > * Bitcoin: bc1q05trax2je6jwf4l99u2z8e0twr3kvq5yssn7g7
 > * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
 > * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
