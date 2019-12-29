@@ -23,7 +23,7 @@
 
 3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `xxxxxxxxx_req.dat` 的文件,
 
-   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
+   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
 
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
@@ -49,7 +49,7 @@
 0. 安装 [Qualcomm USB driver](https://github.com/RicardoMullion/Qualcomm_USB_Driver/blob/10037.3/QUD.WIN.1.1_Installer_10037.3_Setup.exe).
 1. 下载[master分支](https://github.com/sukanka/MEIZU16S_unlock_tutorial/archive/master.zip) 并解压到一个你喜欢的地方。
 2. 下载你的机型的线刷包，解压，将`prog_firehose_ddr.elf` 放入解锁工具所在的文件夹 `MZLOCK`，手机进入 9008 模式，连上电脑，
-3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝](https://qr.alipay.com/fkx00192pp27kkelhxljf0b), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
+3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
 4. 收到回复的解锁文件 `bl.bin`和 `flash.bin` 后，将它们放在解锁工具的文件夹`MZLOCK`下面。
 5. 双击 `unlock.bat`， 根据提示解锁。
 
@@ -59,3 +59,5 @@
 fastboot oem lock
 ```
 即可回锁, **回锁之后建议在 Recovery 彻底清除一次数据!**
+
+# 支付宝捐赠连接
