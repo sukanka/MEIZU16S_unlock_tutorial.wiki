@@ -23,7 +23,7 @@
 
 3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `xxxxxxxxx_req.dat` 的文件,
 
-   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
+   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 支付宝二维码 [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL链接](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复, 也可以不捐赠,等10-30天. **如果你没有捐赠, 邮件标题请不要以 *DONATE* 开头!!**
 
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
