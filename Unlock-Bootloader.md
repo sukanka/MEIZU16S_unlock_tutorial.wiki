@@ -4,10 +4,13 @@ For ODM models, such as 16T, 16x, Note9 and so on, you can use [FRP Method](http
 
 **Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.** Besides, you are suggested to use `fastboot -w` to wipe your data manually, or wipe data in stock recovery using the skill mentioned in [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills).
 
+**ATTENTION: New policy starts 2020-01-12 00:00:00 UTC 0. The price starts at $9, and there is an automatic mathod.**
+
 Here are the links to the two methods and the relock method:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
 * [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
 * [Relock Method](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#relock-method)
+
 
 # New Method(Fastboot)
 This method shall work for all MEIZU devices with Qualcomm processor. This method unlocks your phone in Fastboot mode. Below are the steps:
@@ -20,13 +23,13 @@ This method shall work for all MEIZU devices with Qualcomm processor. This metho
 
 ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203055.jpg)
 
-3. Clike on `Create request` button, a file named as `xxxxxxxxx_req.dat` ( referred as `req.dat` below) will be generated in the same folder that the software is in. Donate US$5 or 40CNY or more using the one of following links:
+3. Clike on `Create request` button, a file named as `xxxxxxxxx_req.dat` ( referred as `req.dat` below) will be generated in the same folder that the software is in. Donate US$14.5 or 100CNY or more using the one of following links:
 > * [Alipay remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175): Scan the QR code via Alipay.
 > * Bitcoin: bc1q05trax2je6jwf4l99u2z8e0twr3kvq5yssn7g7
 > * ETH: 0xab68d30f03731a7dcb4111b2fabb8a9ddeafa6eb
 > * ETC: 0x870b6351c6c6c9a453e8eccbc171265f558c0e41
 > * PayPal: http://paypal.me/remotka
-4. Email your `req.dat` it to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot. You will get the reply with a file like `xxx_res.dat`(referred as `res.dat` below) in about 3 hours. Sometimes the reply will be in Trash, please check it. Or you can get the file in the free queue, waiting for about 10-40 days.
+4. Email your `req.dat` it to [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com) with title starting with **DONATE**, and attach your transaction number as well as your transaction screeshot. You will get the reply with a file like `xxx_res.dat`(referred as `res.dat` below) in about 3 hours. Sometimes the reply will be in Trash, please check it. 
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
 
