@@ -16,6 +16,7 @@
 方法与 Fastboot 方法一致,只是变成了登陆账号解锁.
 链接：https://pan.baidu.com/s/1aXxVBREp8YM2OnbInK-MBg 
 提取码：wwdg 
+
 **建议解锁之后备份`private` 分区! 对再次解锁有帮助.**
 # 新方法(Fastboot)
 
