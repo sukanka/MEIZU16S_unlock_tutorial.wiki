@@ -7,8 +7,15 @@
 
 **建议解锁之后使用 `fastboot -w` 来清除数据，或者重启进入官方Recovery(可能要等比较久), 在 Recovery 按5次音量上,5次音量下,彻底清除一次数据.** 不然可能会出现各种各样的问题,比如不能开机、在Recovey 不能触屏。
 
+** 注意: 从2020-01-12 00:00:00 UTC 0 (北京时间2020-01-12 08:00:00) 开始, 他实行新的收费政策, 使用软件自动解锁收费60元, 要获取解锁文件收费100元. 在新政策开始之前的付款请联系他退款.**
+
 ***
 
+# 新政策的方法
+注意:软件现在有bug, 你至少需要有两个点数,才能重复解锁,重复解锁之前已经解锁的设备不扣点数.
+方法与 Fastboot 方法一致,只是变成了登陆账号解锁.
+链接：https://pan.baidu.com/s/1aXxVBREp8YM2OnbInK-MBg 
+提取码：wwdg 
 
 # 新方法(Fastboot)
 
@@ -23,7 +30,7 @@
 
 3. 点击 `Create request` 按钮, 在软件的目录下会生成一个名为 `xxxxxxxxx_req.dat` 的文件,
 
-   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 支付宝二维码 [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL链接](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复.
+   将它发送到 [fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(100元或14.5美元), 等待回信,有时候回信在垃圾箱. 支付宝二维码 [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL链接](http://paypal.me/remotka), **捐赠时建议把你的邮箱作为附加信息留下**. 大概3小时左右可以收到回复.
 
    ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191128203131.jpg)
 
@@ -49,7 +56,7 @@
 0. 安装 [Qualcomm USB driver](https://github.com/RicardoMullion/Qualcomm_USB_Driver/blob/10037.3/QUD.WIN.1.1_Installer_10037.3_Setup.exe).
 1. 下载[master分支](https://github.com/sukanka/MEIZU16S_unlock_tutorial/archive/master.zip) 并解压到一个你喜欢的地方。
 2. 下载你的机型的线刷包，解压，将`prog_firehose_ddr.elf` 放入解锁工具所在的文件夹 `MZLOCK`，手机进入 9008 模式，连上电脑，
-3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少40元或者5.6美刀), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
+3. 点击 `generate-port_trace.bat`来生成 `port_trace.txt`，将 `port_trace.txt` 发送到[fastrpl@yahoo.com](mailto:fastrpl@yahoo.com), 邮件标题以 **DONATE** 开头, 正文附带上你捐赠的截图和交易号(至少100元+), 等待回信,有时候回信在垃圾箱. 捐赠链接: [支付宝remotka(*ZAR NAIBOV)](https://cli.im/url/info?2a36db933bb4487f169aef6e45313175), [PAYPAL](http://paypal.me/remotka), 大概3小时左右可以收到回复, **捐赠时把你的邮箱留下作为附加信息**.
 4. 收到回复的解锁文件 `bl.bin`和 `flash.bin` 后，将它们放在解锁工具的文件夹`MZLOCK`下面。
 5. 双击 `unlock.bat`， 根据提示解锁。
 
