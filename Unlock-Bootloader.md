@@ -4,6 +4,7 @@ For ODM models, such as 16T, 16x, Note9 and so on, you can use [FRP Method](http
 
 **Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.** Besides, you are suggested to use `fastboot -w` to wipe your data manually, or wipe data in stock recovery using the skill mentioned in [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills).
 
+**2020-01-12 DO NOT MAKE ANY DONATION NOW!** He won't generate any unlock file anymore.
 **ATTENTION: New policy starts 2020-01-12 00:00:00 UTC 0. The price starts at $14.5.**
 
 Here are the links to the two methods and the relock method:
