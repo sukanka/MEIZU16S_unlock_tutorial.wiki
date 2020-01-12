@@ -61,6 +61,8 @@ This tutorial is based on @香槟's tutorial
 >9. Click on **Download** in QPST. When the screen shows **Download Succeed** in blue, your device will boot automaticly later.
 >   ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129132416.png)
 
+If you encountered the error below, first, make sure you have the right configuration. If so, reboot your device into fastboot mode, then connect it to your computer, later press power key and two volume keys until it boots into 9008 mode. Finally, try to download.
+
 
 # Backup QCN Tutorial
 This Tutorial do not require to unlock your device.
