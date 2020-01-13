@@ -4,7 +4,7 @@ For ODM models, such as 16T, 16x, Note9 and so on, you can use [FRP Method](http
 
 **Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.** Besides, you are suggested to use `fastboot -w` to wipe your data manually, or wipe data in stock recovery using the skill mentioned in [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills).
 
-**If you have unlocked your device and don't have the unlock file, you can backup your `private` partion via [Backup& Restore Tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Backup&Restore-Partion), which contains the unlock state and serial number. You can restore it to unlock your device later  again if you relocked.**
+**If you have unlocked your device and don't have the unlock file, you can backup your `private` partion via [Backup&Restore Partion Tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Backup&Restore-Partion), which contains the unlock state and serial number. You can restore it to unlock your device later  again if you relocked.**
 
 Here are the links to the two methods and the relock method:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
