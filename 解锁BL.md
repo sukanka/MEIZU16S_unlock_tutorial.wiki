@@ -7,7 +7,7 @@
 
 **建议解锁之后使用 `fastboot -w` 来清除数据，或者重启进入官方Recovery(可能要等比较久), 在 Recovery 按5次音量上,5次音量下,彻底清除一次数据.** 不然可能会出现各种各样的问题,比如不能开机、在Recovey 不能触屏。
 
-** 如果你没有解锁文件,建议使用根据[备份与恢复分区教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%A4%87%E4%BB%BD%E4%B8%8E%E6%81%A2%E5%A4%8D%E5%88%86%E5%8C%BA%E6%95%99%E7%A8%8B)备份 `private`分区,该分区记录了解锁信息和SN`, 
+**如果你没有解锁文件,建议使用根据[备份与恢复分区教程](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%A4%87%E4%BB%BD%E4%B8%8E%E6%81%A2%E5%A4%8D%E5%88%86%E5%8C%BA%E6%95%99%E7%A8%8B)备份 `private`分区,该分区记录了解锁信息和SN`.**
 
 ***
 
