@@ -1,6 +1,6 @@
 This is the tutorial using QPST to recovery your device, including downgrading your device to a previous version and unbricking your device.
 
-This tutorial contains two parts:
+This tutorial contains three parts:
 * [Unbrick tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Downgrade-Tutorial#unbrick-tutorial)
 * [Backup QCN tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Downgrade-Tutorial#backup-qcn-tutorial)
 * [Backup&Restore Partion Tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Backup&Restore-Partion)
