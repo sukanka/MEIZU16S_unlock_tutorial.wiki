@@ -18,7 +18,7 @@ I need some one to help me transfer these roms to google drive, or microsoft one
 * For 16s, 16th, 16th Plus, firmware on [BaiduNetdisk](https://pan.baidu.com/s/1vaLHIR8GaqaJ1AsqKrTjOQ) password: b5nh. (Thanks to @最飘得手机)
 * For 16x, firmware on [BaiduNetdisk](https://pan.baidu.com/s/1k9DPzos2cswa-Ws19jsTOQ), password: n4u5 (Thanks to @Xiaolock)
 * For 16s, 16s Pro, firmware on [TianyiNetdisk](https://cloud.189.cn/t/MvYNVbjyY77f), password: 3989  (Thanks to @因为我高冷)
-* For 16T and Note 9, firwares are placed [here](https://sukanka.codes:8080/)
+* For 16T, 16s, 16s pro , 16xs, Note9, firmware on [BaiduNetdisk](https://pan.baidu.com/s/1kzzEt_UOpX8bdAXTrRLyrg), password:zxoq (Thanks to @鱼栖)
 
 # Unbrick Tutorial
 **It is strongly suggested that you backup your QCN partion before you start to downgrade, see [this]().** Below is the unbrick tutorial.
