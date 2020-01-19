@@ -11,6 +11,8 @@ Here are the links to the two methods and the relock method:
 * [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
 * [Relock Method](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#relock-method)
 
+# Automatic method
+Similar to the fastboot method, but is automatically processed. See [https://remoteunlockservice.com/payment.php](https://remoteunlockservice.com/payment.php) for details.
 
 # New Method(Fastboot)
 This method shall work for all MEIZU devices with Qualcomm processor. This method unlocks your phone in Fastboot mode. Below are the steps:
