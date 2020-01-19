@@ -11,12 +11,8 @@
 
 ***
 
-# 新政策的方法(失效)
-注意:软件现在有bug, 你至少需要有两个点数,才能重复解锁,重复解锁之前已经解锁的设备不扣点数(**据反馈,重复解锁也扣点数**).
-方法与 Fastboot 方法一致,只是变成了登陆账号解锁.
-链接：https://pan.baidu.com/s/1aXxVBREp8YM2OnbInK-MBg 
-提取码：wwdg 
-
+# 新政策的方法
+方法与 Fastboot 方法一致,只是变成了登陆账号解锁。价格38.99起步( Mastercard, visa)。也可以直接下载软件，然后扫码(中国代理)。地址:[https://remoteunlockservice.com/payment.php](https://remoteunlockservice.com/payment.php)
 
 **建议解锁之后备份`private` 分区! 对再次解锁有帮助.**
 # 新方法(Fastboot)
