@@ -13,11 +13,8 @@ This tutorial contains three parts:
 
 # Firmwares
 
-**NOTICE: ALL THESE FIRMWARES ARE CHINESE VERSION!**
-* For 16s, 16th, 16th Plus, firmware on [BaiduNetdisk](https://pan.baidu.com/s/1vaLHIR8GaqaJ1AsqKrTjOQ) password: b5nh. (Thanks to @最飘得手机)
-* For 16x, firmware on [BaiduNetdisk](https://pan.baidu.com/s/1k9DPzos2cswa-Ws19jsTOQ), password: n4u5 (Thanks to @Xiaolock)
-* For 16s, 16s Pro, firmware on [TianyiNetdisk](https://cloud.189.cn/t/MvYNVbjyY77f), password: 3989  (Thanks to @因为我高冷)
-* For 16th, 16th plus, 16X, 16s, 16spro,16T,16xs,Note9, firmware on [Google Cloud Platform](https://share.sukanka.codes/). (**recommended**)
+You can download  it at [the first page of this tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Guide-to-Unlock-Your-MEIZU-Device).
+
 
 # Unbrick Tutorial
 **It is strongly suggested that you backup your QCN partion before you start to downgrade, see [this]().** Below is the unbrick tutorial.
