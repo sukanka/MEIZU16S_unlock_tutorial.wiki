@@ -22,8 +22,7 @@
 * 重启电脑,使新的环境变量生效,再次尝试 ` adb version` 命令. 
 * 驱动装好了以后只要你不删除它，也不需要重装，可以开始后面的步骤。
 # 刷入 TWRP
-然后就可以刷入 TWRP 了。使用 [@wzsx150](https://weibo.com/u/6033736159) 制作的最新的MEIZU 16S 的 [TWRP](https://pan.baidu.com/s/1As7Qo92pheuwEZTARUMCeQ),  提取码: 2333 ,想要获取最新的 TWRP 可以关注作者的微博.
-
+然后就可以刷入 TWRP 了。
 手机重启进入 `FASTBOOT` 模式， 连上电脑，然后输入
 ```
 fastboot flash recovery $YourPath/YourRecovery.img
