@@ -1,4 +1,4 @@
-You can follow [@wzsx150](https://weibo.com/u/6033736159) at sina blog to obtain the latest TWRP.
+You can flash TWRP compiled by [@wzsx150](https://weibo.com/u/6033736159)  or [@XiNGRZ](https://weibo.com/p/1005051260797924), which you can download at [the first page of this tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Guide-to-Unlock-Your-MEIZU-Device).
 
 This page mainly contains two parts:
 * [install Adb/Fastboot drivers](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Flash-TWRP#install-adbfastboot-drivers)
