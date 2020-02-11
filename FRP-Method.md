@@ -1,4 +1,4 @@
-If you are using ODM models such as 16T, Note 9, 16x. You can use this method to unlock your device FOR FREE. The original idea is from [@HenGe_](https://weibo.com/lbule).
+If you are using ODM models such as 16T, Note 9, 16x, X8, 16xs. You can use this method to unlock your device FOR FREE. The original idea is from [@HenGe_](https://weibo.com/lbule).
 
 This method do not applies to Non-ODM(or OEM) models, like 16s and 16th and so on.
 
