@@ -1,4 +1,4 @@
-注意:本方法适用于 **16T, 16xs, Note9, X8, Note6 等公模机(ODM)**,本方法是完全免费的, 思路来源于 [@HenGe_](https://weibo.com/lbule)。
+注意:本方法适用于 **16T, 16xs, 16X, Note9, X8, Note6 等公模机(ODM)**,本方法是完全免费的, 思路来源于 [@HenGe_](https://weibo.com/lbule)。
 
  16S, 16S Pro, 16th, 16th Plus 暂时无法使用本方法, 解锁方法请参见[解锁 BL](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E8%A7%A3%E9%94%81BL), **注意: 这可能会导致一定的费用!**
 
