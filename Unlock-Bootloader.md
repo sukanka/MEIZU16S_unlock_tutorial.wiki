@@ -1,6 +1,6 @@
 There are TWO methods to unlock your phone, **I suggest the new one**, which is based on Fastboot mode.
 
-For ODM models, such as 16T, 16x, 16xs Note9 and so on, you can use [FRP Method](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/FRP-Method)  to unlock your device FOR FREE!
+**For ODM models, such as 16T, 16xs Note9 and so on, you can use [FRP Method](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/FRP-Method)  to unlock your device FOR FREE!**
 
 **Notice: All the unlock files you get can be reused, YOU DO NOT HAVE TO REDONATE AFTER YOU RELOCK YOUR PHONE AND WANT TO UNLOCK IT AGAIN.** Besides, you are suggested to use `fastboot -w` to wipe your data manually, or wipe data in stock recovery using the skill mentioned in [Skills](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Some-Useful-Skills).
 
