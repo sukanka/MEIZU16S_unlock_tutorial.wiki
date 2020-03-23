@@ -38,11 +38,13 @@ This tutorial is based on @香槟's tutorial
 >
 >   ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129125549.png)
 >
->5. Click on **Browse**, go to your unzipped firmware's location and select **prog_firehose_ddr_provision.elf**
+>5. Click on **Browse**, go to your unzipped firmware's location and select **prog_firehose_ddr_provision.elf** (`prog_firehose_ddr.elf` is OK, too)
 >
 >   ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129125637.png)
 >
 >6. Click on **LoadXML** and then select `rawprogram_unsparse0.xml`--`rawprogram_unsparse5.xml`, it's 6 files in total，click on OK，then select `patch0.xml`--`patch5.xml`, it's also 6 files, click on OK. 
+
+**Note: some devices may have only two or fewer `patch#.xml` and `rawprogram_unsparse#.xml` files. That's OK, just select all of them.
 >
 >   ![](https://sukanka-figure-bed.oss-cn-chengdu.aliyuncs.com/githubImage2019/20191129130109.png)
 >
