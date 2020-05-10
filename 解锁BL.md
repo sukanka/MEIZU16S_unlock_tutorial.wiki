@@ -59,7 +59,8 @@
 5. 双击 `unlock.bat`， 根据提示解锁。
 
 # 回锁方法
-将手机重启到 Fastboot 模式,连上电脑, 电脑打开命令行输入 
+首先确保你已经安装了 Fastboot 驱动，可参考 [安装 Adb/Fastboot 驱动](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/%E5%88%B7%E5%85%A5-TWRP#%E5%AE%89%E8%A3%85-adbfastboot-%E9%A9%B1%E5%8A%A8)
+然后将手机重启到 Fastboot 模式,连上电脑, 电脑打开命令行输入 
 ```
 fastboot oem lock
 ```
