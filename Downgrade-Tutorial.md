@@ -8,7 +8,7 @@ This tutorial contains three parts:
 **NOTICE: THIS CAN'T BE PERFORMED UNTIL YOU UNLOCK YOUR DEVICE!**
 
 # Some tools
-* [Qualcomm USB driver](https://github.com/RicardoMullion/Qualcomm_USB_Driver/blob/10037.3/QUD.WIN.1.1_Installer_10037.3_Setup.exe ) Download and install.
+* [Qualcomm USB driver](https://mirrors.lolinet.com/software/windows/Qualcomm/QUD/ ) Download and install.
 * [Qualcomm QPST](https://mirrors.lolinet.com/software/windows/Qualcomm/QPST/ ) Download the latest version, unzip and install.
 
 # Firmwares
