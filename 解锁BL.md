@@ -12,7 +12,7 @@
 ***
 
 # 新政策的方法
-方法与 Fastboot 方法一致,只是变成了登陆账号解锁。价格38.99起步( Mastercard, visa)。也可以直接下载软件，然后扫码(中国代理)。地址:[https://remoteunlockservice.com/payment.php](https://remoteunlockservice.com/payment.php)
+方法与 Fastboot 方法一致,只是变成了登陆账号解锁。价格38.99起步(俄区)，国区60。也可以直接下载软件，然后扫码(中国代理，60)。地址:[https://remoteunlockservice.com/payment.php](https://remoteunlockservice.com/payment.php)
 
 **建议解锁之后备份`private` 分区! 对再次解锁有帮助.**
 # 新方法(Fastboot)
