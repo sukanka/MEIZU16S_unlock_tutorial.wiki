@@ -6,6 +6,8 @@ There are TWO methods to unlock your phone, **I suggest the new one**, which is 
 
 **If you have unlocked your device and don't have the unlock file, you can backup your `private` partition via [Backup&Restore Partition Tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Backup&Restore-Partition), which contains the unlock state and serial number. You can restore it to unlock your device later  again if you relocked.**
 
+For devices newer than 16s, such as 16s, 16s pro, 17 and so on. DO NOT use the old method, or your phone will be locked and won't work on Flyme 8. If you already done this, see the [Unbrick tutorial](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Downgrade-Tutorial) to downgrade!
+
 Here are the links to the two methods and the relock method:
 * [New Method(Fastboot)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader)
 * [Old Method(9008)](https://github.com/sukanka/MEIZU16S_unlock_tutorial/wiki/Unlock-Bootloader#old-method9008)
